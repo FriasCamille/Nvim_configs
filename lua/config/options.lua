@@ -1,4 +1,4 @@
-vim.cmd.colorscheme("cyberdream")
+vim.cmd.colorscheme("olive-crt")
 vim.opt.clipboard = "unnamedplus"
 vim.opt.cursorline = true
 vim.opt.number = true
